@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital Addiction Predictor</title>
+    <style>
+body {
+    font-family: Arial;
+    margin: 40px;
+}
+h1 { color: #333; }
+</style>
+
+</head>
+<body>
+
+<h1>Digital Addiction Predictor</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="file" required>
+    <button type="submit">Predict</button>
+</form>
+
+{% if result %}
+    <h2>Prediction Results:</h2>
+    <ul>
+        {% for r in result %}
+            <li>{{ r }}</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+
+</body>
+</html>
